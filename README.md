@@ -23,4 +23,7 @@
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gauravgit-dotcom/gauravgit-dotcom/main/code_race.svg" alt="Code race animation" width="100%">
+</p>
 </a>
