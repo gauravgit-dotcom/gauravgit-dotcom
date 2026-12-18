@@ -52,7 +52,7 @@ text, tspan {white-space: pre;}
 <text x="488" y="90" fill="#c9d1d9">
 <tspan x="488" y="90">gauravgit-dotcom -——————————————————————————————————————————-—-</tspan>
 <tspan x="488" y="110"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ................................................ </tspan><tspan class="value">macOS</tspan></tspan>
-<tspan x="488" y="130"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ....................... </tspan><tspan class="value" id="age_data">19 years, 5 months, 5 days</tspan></tspan>
+<tspan x="488" y="130"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ....................... </tspan><tspan class="value" id="age_data">19 years, 5 months, 6 days</tspan></tspan>
 <tspan x="488" y="150"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ................................. </tspan><tspan class="value">B.Tech CSE Student</tspan></tspan>
 <tspan x="488" y="170"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">DSA Grinder (latest build)</tspan></tspan>
 <tspan x="488" y="190"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">VS Code (latest)</tspan></tspan>
