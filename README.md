@@ -4,11 +4,11 @@
     <img alt="Gaurav's GitHub Profile README" src="https://raw.githubusercontent.com/gauravgit-dotcom/gauravgit-dotcom/main/light_mode.svg">
   </picture>
 
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/gauravgit-dotcom/gauravgit-dotcom/main/code_race.svg" alt="Code race animation" width="100%">
-</p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/gauravgit-dotcom/gauravgit-dotcom/main/pixel_world.svg" alt="Pixel world" width="100%">
 </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gauravgit-dotcom/gauravgit-dotcom/main/code_race.svg" alt="Code race animation" width="100%">
+</p>
+
 </a>
