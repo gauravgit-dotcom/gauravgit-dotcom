@@ -10,5 +10,8 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/gauravgit-dotcom/gauravgit-dotcom/main/code_race.svg" alt="Code race animation" width="100%">
 </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gauravgit-dotcom/gauravgit-dotcom/main/debugger.svg" alt="The Debugger: open for internships 2027" width="100%">
+</p>
 
 </a>
